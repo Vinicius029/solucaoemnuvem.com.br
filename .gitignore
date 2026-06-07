@@ -1,0 +1,20 @@
+# Arquivos sensíveis
+terraform.tfvars
+terraform.tfvars.json
+
+# State files — contém dados sensíveis da infraestrutura
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Pasta de providers — binários pesados
+.terraform/
+
+# Arquivos de crash
+crash.log
+crash.*.log
+
+# Variáveis de ambiente
+.env
+*.env
