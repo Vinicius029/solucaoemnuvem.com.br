@@ -99,8 +99,6 @@ meu-projeto/
 └── terraform.tfvars  # Valores das variáveis (não commitar!)
 ```
 
-> ⚠️ **Nunca commite o `terraform.tfvars`** — adicione ao `.gitignore`
-
 ---
 
 ## Como Provisionar
@@ -116,7 +114,7 @@ cd meu-projeto
 
 ```hcl
 aws_region   = "us-east-1"
-project_name = "solucaoemnuvem"
+project_name = "nome"
 ```
 
 ### 3. Inicialize o Terraform
@@ -257,23 +255,6 @@ terraform destroy
 ```
 
 > ⚠️ Isso remove **todos** os recursos. Use com cuidado em produção.
-
----
-
-## Aprendizados
-
-Este projeto cobriu na prática os seguintes conceitos:
-
-- **IaC com Terraform** — declarar infraestrutura como código, versionável e reproduzível
-- **VPC** — criar uma rede isolada com subnet pública, Internet Gateway e Route Table
-- **Security Groups** — controle de tráfego de rede sem expor portas desnecessárias
-- **EC2 + user_data** — provisionar servidor já configurado na inicialização
-- **IAM Role + Instance Profile** — conceder permissões à EC2 de forma segura
-- **SSM Session Manager** — acesso à instância sem SSH e sem expor portas
-- **Elastic IP** — garantir que o IP não mude após reinicializações
-- **Route 53** — gerenciar DNS como código e integrar com domínio externo
-- **Certbot + Let's Encrypt** — emitir e renovar certificado SSL gratuitamente
-- **Nginx** — configurar servidor web com virtual host por domínio
 
 ---
 
